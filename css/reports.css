@@ -1,0 +1,21 @@
+.paper { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 28px; overflow-x: auto; }
+.rpt { font-family: Arial, Helvetica, sans-serif; color: #000; font-size: 11pt; line-height: 1.4; min-width: 560px; }
+.rpt h1 { font-size: 22pt; margin: 0; font-weight: 700; }
+.rpt h2, .card .rpt h2 { font-family: Arial, Helvetica, sans-serif; font-size: 15pt; font-weight: 700; text-transform: none; letter-spacing: 0; display: block; margin: 14px 0 4px; color: #000; }
+.rpt th, .rpt td { font-size: 11pt; text-transform: none; letter-spacing: 0; color: #000; border-top: 0; vertical-align: top; }
+.rpt th { font-weight: 700; }
+.rpt h3 { font-size: 13pt; margin: 20px 0 8px; }
+.rpt h4 { font-size: 11pt; margin: 14px 0 6px; }
+.rpt p { margin: 4px 0; }
+.rpt-kop { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.rpt-logo { width: 64px; height: auto; }
+#printArea { display: none; }
+
+@media print {
+  @page { size: A4; margin: 16mm; }
+  body { background: #fff; }
+  .app, #chat, #toasts { display: none !important; }
+  #printArea { display: block; }
+  #printArea .rpt { min-width: 0; }
+  tr { page-break-inside: avoid; }
+}

@@ -1,0 +1,8 @@
+/* Entry point CSS: kode dipisah berdasarkan fungsi. */
+@import url("css/base.css");
+@import url("css/layout.css");
+@import url("css/components.css");
+@import url("css/pages.css");
+@import url("css/chat.css");
+@import url("css/reports.css");
+@import url("css/responsive.css");

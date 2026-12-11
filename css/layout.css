@@ -1,0 +1,45 @@
+.app { display: grid; grid-template-columns: 272px minmax(0, 1fr); min-height: 100vh; }
+
+.sidebar {
+  background: var(--card);
+  border-right: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  z-index: 40;
+}
+.side-brand { display: flex; align-items: center; gap: 12px; padding: 22px 20px; border-bottom: 1px solid var(--line); }
+.brand-logo { width: 54px; height: 58px; object-fit: contain; flex: none; }
+.welcome-logo { width: 72px; height: auto; flex: none; }
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--ink);
+  background-image: repeating-conic-gradient(var(--ink) 0% 25%, var(--yellow) 0% 50%);
+  background-size: 14px 14px;
+}
+.brand-text strong { display: block; font-family: var(--font-display); font-weight: 800; font-style: italic; font-size: 28px; line-height: 1; letter-spacing: 0.02em; color: var(--ink); }
+.brand-text small { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+.nav { padding: 8px 12px 16px; flex: 1; }
+.nav-group { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding: 20px 10px 8px; }
+.nav-item { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 12px; font-weight: 600; color: var(--text); position: relative; }
+.nav-item:hover { background: var(--soft); }
+.nav-item.active { background: var(--yellow-soft); color: var(--ink); }
+.nav-item.active::before { content: ""; position: absolute; left: -12px; top: 8px; bottom: 8px; width: 4px; border-radius: 0 4px 4px 0; background: var(--yellow); }
+.nav-item .badge { margin-left: auto; }
+.side-foot { padding: 16px; border-top: 1px solid var(--line); }
+.role-pill { background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-align: center; font-size: 13px; font-weight: 600; }
+
+.main { min-width: 0; display: flex; flex-direction: column; }
+.topbar { position: sticky; top: 0; z-index: 30; background: rgba(255, 255, 255, 0.96); border-bottom: 1px solid var(--line); padding: 14px 32px; display: flex; align-items: center; gap: 16px; }
+.top-title { flex: 1; min-width: 0; }
+.top-title h1 { font-family: var(--font-display); font-weight: 800; font-style: italic; text-transform: uppercase; font-size: 30px; line-height: 1; color: var(--ink); }
+.top-title p { font-size: 14px; color: var(--muted); margin-top: 2px; }
+.top-right { display: flex; align-items: center; gap: 12px; }
+.demo-note { background: var(--ink); color: var(--yellow); font-size: 13px; font-weight: 600; text-align: center; padding: 6px 16px; }
+.view { padding: 28px 32px 64px; display: flex; flex-direction: column; gap: 24px; min-width: 0; }
